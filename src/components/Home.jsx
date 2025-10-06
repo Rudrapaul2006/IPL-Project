@@ -3974,10 +3974,10 @@ const Home = () => {
   let filterData = data.matchDetails.filter(
     (singleMatch) => singleMatch["matchDetailsMap"]
   );
-  
+
   console.log("Const Data = ");
   console.log(filterData);
-// // end part - 1
+  // // end part - 1
 
 
 
@@ -4025,20 +4025,20 @@ const Home = () => {
   return (
     <div>
       {matchesData.map((data, i) => (
-        data.matchDetailsMap.match.map((singleMatch, index) => (
-         
-            <div className="flex" key={index}>
 
-              <Link to={`/matchdetails/${singleMatch.matchInfo.matchId}`} > 
-              {singleMatch.matchInfo.team1.teamSName} vs {singleMatch.matchInfo.team2.teamSName}  
-              {singleMatch.matchInfo.status} 
-              </Link>
+          <div key={i}>
+            {data.matchDetailsMap.match.map((singleMatch, index) => (
+              <div key={index}>
+                <Link to={`/matchdetails/${singleMatch.matchInfo.matchId}`}>
+                  {singleMatch.matchInfo.team1.teamSName} vs {singleMatch.matchInfo.team2.teamSName} — {singleMatch.matchInfo.status}
+                </Link>
+              </div>
+            ))}
+          </div>
 
-            </div>
-         
-        ))
       ))}
     </div>
+
   );
 }
 

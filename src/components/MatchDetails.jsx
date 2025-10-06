@@ -5,8 +5,8 @@ import PlayerDetails from "./PlayerDetails";
 
 
 
-// Fixed Data :
-// function MatchDetail() {
+// // Fixed Data :
+// function MatchDetails() {
 //     let { id } = useParams();
 
 //     let fixedData = {
@@ -873,7 +873,7 @@ import PlayerDetails from "./PlayerDetails";
 //                     ]}>
 
 //                     {fixedData.matchInfo.team1.playerDetails.map((data , i) => (
-//                         <p key={i}>
+//                         <p key={i} className="">
 //                             {data.fullName}
 //                             {data.role}
 
@@ -891,7 +891,7 @@ import PlayerDetails from "./PlayerDetails";
 //     );
 // }
 
-// export default MatchDetail;
+// export default MatchDetails;
 
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -928,7 +928,7 @@ function MatchDetails() {
     }
 
     useEffect(() => {
-        FetchMatchDetail();
+        // FetchMatchDetail();
     }, [id]);
 
     if (loading) {
@@ -961,17 +961,3 @@ function MatchDetails() {
 }
 
 export default MatchDetails;
-
-
-
-
-
-// // Player's details by team id
-// const url = 'https://cricbuzz-cricket.p.rapidapi.com/teams/v1/58/players';
-// const options = {
-// 	method: 'GET',
-// 	headers: {
-// 		'x-rapidapi-key': '5f7401371fmsh9968c49370305f8p10d997jsn3c0f3774a6ea',
-// 		'x-rapidapi-host': 'cricbuzz-cricket.p.rapidapi.com'
-// 	}
-// };

@@ -22,7 +22,7 @@ function PlayerDetails({ teamId, teamName }) {
             console.log(`Players for team ${teamId}:`, result);
             setPlayers(result.player || []);
         } catch (error) {
-            console.error("Error fetching team players:", error);
+            throw error;
         } finally {
             setLoading(false);
         }
